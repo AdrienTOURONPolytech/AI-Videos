@@ -1,0 +1,5 @@
+"""Assemble les morceaux d'images et la bande-son -> travail/video.mp4 (H.264, 1080x1920, couleurs BT.709, son AAC à -14 LUFS)."""
+import base,subprocess,glob
+S=sorted(glob.glob('travail/images/0?.mp4')); assert len(S)==4,S
+open('travail/liste.txt','w').write(''.join(f"file 'images/{x[-6:]}'\n" for x in S))
+subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i','travail/liste.txt','-i','travail/bande_son.wav','-filter_complex','[0:v]scale=in_color_matrix=bt601:out_color_matrix=bt709:in_range=limited:out_range=limited,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=limited,format=yuv420p[v]','-map','[v]','-map','1:a','-r','30','-c:v','libx264','-preset','fast','-crf','20','-maxrate','8M','-bufsize','16M','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv','-af','volume=0.5dB','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart','travail/video.mp4'],check=True); print('assemblé : travail/video.mp4')

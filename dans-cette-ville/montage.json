@@ -1,0 +1,14 @@
+{
+ "accel": 1.05,
+ "prises": [["fabieng",33],["fabieng",32],["fabieng",4],["fabieng",31],["fabieng",31],["fabieng",31],["fabieng",21],["fabieng",32]],
+ "silence": 0.14,
+ "silences": {"ville":0.12,"droitards":0.22,"crs":0.32,"canape":0.22,"pates":0.22,"poubelle":0.28,"mamies":0.2,"deputes":0.2,"chute":1.95,"melenchon":0.75,"riches":0.16,"hopital":0.22,"milliardaire":0.32,"beurre":0.2,"commerces":0.2,"petanque":0.2,"epinards":0.22,"canards":0.3,"pardon":0.22,"pancarte":0.24},
+ "bords": {
+  "smic":[0,"commerces",0,0.012], "commerces":[0.08,0,0,0.045], "petanque":[0,"cantine",0,0.008], "cantine":[0.045,0.12,0,0.03],
+  "chute":[0.27,0,0.11,0.045], "epinards":[0.155,0,0.12,0.045], "pancarte":[0,0.14,0,0.03], "fin":[0,0.33,0,0.05],
+  "droitards":[0,0,0.1,0.045], "hopital":[0,0,0.08,0.045], "canards":[0,0,0.06,0.045], "pardon":[0,0,0.1,0.045],
+  "deputes":[0,0,0.06,0.045], "riches":[0,0,0.04,0.045], "milliardaire":[0,0,0.04,0.045], "marche":[0,0,0.04,0.045]
+ },
+ "ancres": {"marche":["descendent"],"crs":["se","casser","gueule","CRS"],"poubelle":["Là"],"mamies":["descendu"],"deputes":["et"],"chute":["est"],"melenchon":["pouvoir"],"milliardaire":["Il"],"pates":["euros","Ça"],"petanque":["son"],"canards":["font"],"riches":["un"],"hopital":["l'hôpital"],"prix":["il"],"smic":["trois"],"retraite":["la"],"pardon":["sont"],"pancarte":["une"]},
+ "fins_ancrees": ["chute","melenchon","crs","milliardaire"]
+}
