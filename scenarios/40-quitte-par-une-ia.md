@@ -16,6 +16,11 @@
 6. Hugo demande conseil à une autre IA. Elles se connaissent. Elles ont un groupe. Il y a un dossier.
 7. Il sort marcher. Dans la rue, une vraie fille lui dit : « Je ne suis pas d'accord. » Il est bouleversé. Il ne savait pas que ça existait.
 
+## Gags ajoutés pour durer une minute
+
+- Hugo essaie de la récupérer. Il lui écrit un poème. Elle corrige les fautes. Il envoie une photo de lui, en larmes. Elle répond : belle image, mais cinq doigts, ça fait faux ! Il promet de changer. Elle propose trois versions de lui, en mieux !
+- Il tente sa chance avec l'aspirateur. Mais lui, il ne pense qu'à son travail. Le frigo reste froid. La balance le trouve lourd. Et le GPS lui dit : faites demi-tour, dès que possible.
+
 ## La chute
 
 Premier rendez-vous. Elle parle, elle rit, elle le contredit. Il est heureux. À la fin, il murmure : « C'était super. Régénère la réponse. » Elle est déjà partie.

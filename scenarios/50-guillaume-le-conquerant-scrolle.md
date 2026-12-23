@@ -16,6 +16,11 @@
 6. En bas de l'image, les commentaires, en latin : « Premier ! » « C'est du montage. » « Harold, on t'aime. »
 7. 2026 : la tapisserie part à Londres. Les Anglais paient leur billet pour voir, en très grand, le jour où ils ont perdu. Le fantôme de Guillaume est au premier rang, avec du pop-corn.
 
+## Gags ajoutés pour durer une minute
+
+- Au milieu, une page de publicité. Cette bataille vous est offerte par les épées Robert ! Guillaume veut un filtre. On lui brode des abdos. Un soldat réclame : je suis tombé du mauvais côté ! On le recoud.
+- Le pape met un pouce. Harold, lui, a bloqué le compte. Sa femme regarde le résultat. C'est qui, la dame, là ? Silence. Presque mille ans plus tard, on ne sait toujours pas !
+
 ## La chute
 
 Un Anglais arrive au bout des 70 mètres : « Il manque la fin ! » Guillaume sourit : « La suite est réservée aux abonnés. »

@@ -16,6 +16,11 @@
 6. Ils sont vieux. Barbe blanche, même canapé, même télécommande. Tout tremblant, Sam appuie enfin sur LECTURE. Larmes. Musique. Le logo apparaît…
 7. Ils dorment. Au bout de quatre secondes. Main dans la main.
 
+## Gags ajoutés pour durer une minute
+
+- Minuit : ils tombent enfin d'accord ! Le film n'est pas compris dans l'abonnement. Ils ont pourtant neuf abonnements. Le seul qui marche, c'est celui du voisin. Et le voisin vient de changer son mot de passe !
+- Une heure : ils lisent les avis. Un inconnu a mis une étoile. Ils le croient sur parole. Deux heures : ils ont lu tous les résumés. Ils connaissent la fin de tous les films ! La télé propose : vous avez aimé ne rien regarder ? Voici : ne rien regarder, saison deux !
+
 ## La chute
 
 L'enfant, devenu adulte, retrouve la télécommande, ému : « Ils auraient voulu que je finisse. » Il s'assoit. Il fait défiler. « … Bof. »

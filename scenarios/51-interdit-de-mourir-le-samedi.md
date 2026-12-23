@@ -15,6 +15,10 @@
 5. La nouvelle se répand. Des cars entiers de retraités emménagent.
 6. Vendredi, Paulette est prête, avec sa valise. Mais il faut un médecin. La Mort téléphone : premier rendez-vous dans quatorze mois.
 
+## Gags ajoutés pour durer une minute
+
+- Elle prend une chambre à l'hôtel. C'est pour combien de nuits ? La dernière, normalement. À la mairie, elle demande une dérogation. On lui réclame un justificatif de domicile. Vous habitez où ? Un peu partout.
+
 ## La chute
 
 La Mort s'est mise à la belote. Un touriste demande : « Personne ne meurt, ici ? C'est l'air pur ? » Paulette pose sa carte : « Non. C'est le manque de médecins ! »

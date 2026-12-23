@@ -16,6 +16,11 @@
 6. Jour 2 : un bébé naît dans l'allée. Il applaudit. On lui propose un rôle.
 7. Raymond craque, se lève et hurle : « STOP ! Je dois aller aux toilettes ! » Silence total. Trois mille visages. Un critique murmure : « Quelle performance. »
 
+## Gags ajoutés pour durer une minute
+
+- Au bout de dix heures, les mains fument. On distribue des gants de cuisine, et de la pommade. Les voisins appellent la police. La police arrive. Elle applaudit. Dans la salle d'à côté, un autre film commence. On n'entend rien. On l'adore aussi !
+- Sur scène, l'acteur salue. La cuillère salue aussi. Elle reçoit le prix d'interprétation. Elle n'avait pas préparé de discours. Et au troisième rang, une fourchette quitte la salle, très digne.
+
 ## La chute
 
 Ovation pour Raymond. Vingt-deux minutes. Il n'est toujours pas aux toilettes.
