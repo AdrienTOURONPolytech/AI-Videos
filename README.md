@@ -7,7 +7,7 @@ Hors liste : [Dans cette ville, il y a deux types de personnes](tiktok/00-dans-c
 
 ## Scénarios
 
-**49 faites sur 50**. Une case cochée = la vidéo est faite.
+**50 faites sur 50**. Une case cochée = la vidéo est faite.
 
 **Actualité**
 
@@ -61,7 +61,7 @@ Hors liste : [Dans cette ville, il y a deux types de personnes](tiktok/00-dans-c
 36. [x] [L'épidémie du 19 novembre](scenarios/36-tous-malades-le-19-novembre.md) → [vidéo](tiktok/36-tous-malades-le-19-novembre/)
 37. [x] [L'influenceur qui aimait soudain la France](scenarios/37-influenceur-de-retour.md) → [vidéo](tiktok/37-influenceur-de-retour/)
 38. [x] [La morning routine qui commence la veille](scenarios/38-la-morning-routine.md) → [vidéo](tiktok/38-la-morning-routine/)
-39. [ ] [40 grammes de protéines](scenarios/39-la-baguette-proteinee.md)
+39. [x] [40 grammes de protéines](scenarios/39-la-baguette-proteinee.md) → [vidéo](tiktok/39-la-baguette-proteinee/)
 40. [x] [Quitté par son intelligence artificielle](scenarios/40-quitte-par-une-ia.md) → [vidéo](tiktok/40-quitte-par-une-ia/)
 41. [x] [Le lutin farceur se met en grève](scenarios/41-le-lutin-farceur-en-greve.md) → [vidéo](tiktok/41-le-lutin-farceur-en-greve/)
 42. [x] [Bonjour, dispo pour 2 € ?](scenarios/42-negociations-vinted.md) → [vidéo](tiktok/42-negociations-vinted/)
