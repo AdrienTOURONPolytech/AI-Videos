@@ -7,7 +7,7 @@ Hors liste : [Dans cette ville, il y a deux types de personnes](tiktok/00-dans-c
 
 ## Scénarios
 
-**50 faites sur 50**. Une case cochée = la vidéo est faite.
+**51 faites sur 51**. Une case cochée = la vidéo est faite.
 
 **Actualité**
 
@@ -76,3 +76,9 @@ Hors liste : [Dans cette ville, il y a deux types de personnes](tiktok/00-dans-c
 48. [x] [La banane à 6 millions](scenarios/48-la-banane-a-6-millions.md) → [vidéo](tiktok/48-la-banane-a-6-millions/)
 49. [x] [Le film que personne n'a jamais commencé](scenarios/49-le-film-jamais-commence.md) → [vidéo](tiktok/49-le-film-jamais-commence/)
 50. [x] [La plus longue story du Moyen Âge](scenarios/50-guillaume-le-conquerant-scrolle.md) → [vidéo](tiktok/50-guillaume-le-conquerant-scrolle/)
+
+## Nouveaux scénarios
+
+**Actualité**
+
+51. [x] [Il est interdit de mourir le samedi](scenarios/51-interdit-de-mourir-le-samedi.md) → [vidéo](tiktok/51-interdit-de-mourir-le-samedi/)
