@@ -16,6 +16,11 @@
 6. Puis les Anglais remarquent, eux aussi, que défendre est facultatif. Le tableau d'affichage demande une prime.
 7. Score final : 6-4. Ce n'est plus une finale, c'est un set de tennis.
 
+## Gags ajoutés pour durer une minute
+
+- L'inspecteur interroge le ballon. Il a tout vu, mais il a la tête qui tourne. L'entraîneur montre son plan. Dix flèches vers l'avant. Et derrière, un point d'interrogation. On lance un avis de recherche. Signe particulier : court dans le mauvais sens.
+- Côté défense, la pelouse est comme neuve. Une mouette y a fait son nid. Elle est très bien placée !
+
 ## La chute
 
 L'inspecteur ferme son carnet : « Affaire classée. » Un défenseur arrive en claquettes, glace à la main : « Pardon, c'est à quelle heure, le match ? »

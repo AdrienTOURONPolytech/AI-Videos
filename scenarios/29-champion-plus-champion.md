@@ -16,6 +16,11 @@
 6. « Novembre : dernier arrêt. On me redonne au Sénégal. J'ai enfin compris comment ils font la fête au ralenti. »
 7. Les deux peuples se croisent à l'aéroport et partagent un thé avec la coupe. Elle s'endort sur un tapis à bagages.
 
+## Gags ajoutés pour durer une minute
+
+- Moi, je ne défais même plus ma valise. J'ai la carte de fidélité. Au dixième voyage, un café offert ! Le douanier me reconnaît. Rien à déclarer ? Si. Une migraine. Et le graveur grave un nom, l'efface, le regrave. Il ne reste presque plus de coupe !
+- Mon facteur a démissionné. Il m'écrit encore. De loin. La nuit, je rêve que je suis un vase, sur une cheminée, avec trois tulipes. Personne ne crie. Personne ne me soulève. Le bonheur !
+
 ## La chute
 
 Six mois de vacances bien méritées. Son téléphone sonne : « Allô, ici le service des recours… » La coupe saute par le hublot.

@@ -16,6 +16,10 @@
 6. À chaque bip, zoom arrière : en France, un automobiliste voit le prix de l'essence monter en direct. BIP. BIP. « Mais arrêtez de passer ! »
 7. Des diplomates se réunissent pour lever la barrière. Il faut l'appoint. Personne n'a la monnaie.
 
+## Gags ajoutés pour durer une minute
+
+- Le capitaine demande une facture. Il faut remplir un formulaire, à l'encre de calmar ! Dans la file, les marins s'installent. Pétanque, barbecue, et même un mariage. Un dauphin passe sans payer. Flashé ! Il perd trois points. Et un banc de sardines demande le tarif famille nombreuse. Elles sont huit mille !
+
 ## La chute
 
 La barrière se lève enfin. Le capitaine pleure de joie. Cinquante mètres plus loin, un panneau : « Prochain péage : 2 km. »

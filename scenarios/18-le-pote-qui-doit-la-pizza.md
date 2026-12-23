@@ -16,6 +16,11 @@
 6. François, choqué : « Lui, c'est un créateur de bulles. »
 7. Chaque année, il jure que l'an prochain, il sera à l'équilibre. Il le dit sur un pied. Il tombe.
 
+## Gags ajoutés pour durer une minute
+
+- La banque appelle. François ne répond pas, il est en réunion sur la dette. La réunion a coûté mille euros de petits fours. On lui propose de rendre la pizza. Il reste une olive. Elle est classée monument historique !
+- Les voisins se moquent. Mais l'Italien doit deux pizzas, et le Japonais doit le restaurant ! Une agence vient lui mettre une note. Il perd un A. Il l'accroche sur le frigo, à côté du dessin du petit.
+
 ## La chute
 
 Cinquante ans plus tard, un livreur sonne : « La pizza, c'est pour qui ? » Ils se retournent tous vers le bébé.

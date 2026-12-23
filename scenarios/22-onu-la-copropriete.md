@@ -16,6 +16,10 @@
 6. On adopte enfin un texte à l'unanimité : le feu est prié de réfléchir.
 7. Pendant ce temps, dans l'escalier, les locataires se passent des seaux. Personne ne leur a demandé leur avis. Le feu recule.
 
+## Gags ajoutés pour durer une minute
+
+- On crée une commission sur le feu. Puis une sous-commission sur la fumée ! Des experts arrivent, en casque bleu, avec un carnet. Ils ont le droit de regarder. Ils confirment : c'est chaud ! Leur rapport fait neuf cents pages. Il brûle très bien. On le traduit en six langues. Dans aucune, on ne trouve le mot : eau.
+
 ## La chute
 
 Le syndic conclut, soulagé : « Grâce à notre action, la situation est sous contrôle. Prochaine réunion… » Le plafond tombe. « … en visio. »
