@@ -16,6 +16,11 @@
 6. Un producteur en limousine arrive à Montaigu avec une valise de billets. L'employé : « Je peux pas, j'ai la séance de 20 h 30. »
 7. Tous les films veulent maintenant leur affiche au marqueur. Le super-héros le plus cher du monde devient un bonhomme bâton. Il est ravi, il a l'air mince.
 
+## Gags ajoutés pour durer une minute
+
+- Un grand musée appelle. Il veut accrocher la chaussette à côté de la Joconde ! La Joconde est jalouse. Elle ne sourit plus du tout. Un critique pleure devant le ver. Quelle solitude ! C'est une chaussette sans sa paire !
+- Alors l'employé reprend son marqueur, et il lui dessine une copine. Toute la salle pleure. C'est le plus beau film d'amour de l'année !
+
 ## La chute
 
 La vraie affiche arrive enfin, en carton doré. Le directeur la regarde, regarde le mur, et s'en sert pour caler la porte.
