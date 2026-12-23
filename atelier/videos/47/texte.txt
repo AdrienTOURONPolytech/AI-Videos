@@ -1,0 +1,27 @@
+films | Dans les films, les super-héros sauvent le monde.
+ticket | En France, ils prennent d'abord un ticket !
+
+atterrit | Un héros atterrit à la préfecture. Je viens arrêter la météorite !
+rdv | Vous avez rendez-vous ?
+numero | Il a le numéro huit cent quarante-sept. On en est au douze.
+
+metier | Profession ? Super-héros ! Ça n'existe pas. Je vous mets intermittent.
+secret | Votre vrai nom ? C'est secret ! Alors je ne peux rien faire.
+
+cape | La cape doit être homologuée.
+slip | Et le slip par-dessus le pantalon, c'est un autre service !
+
+ciel | Dehors, le ciel devient orange. Les gens crient !
+pause | La dame part en pause déjeuner.
+
+mechant | Le méchant arrive, pour profiter du chaos !
+rdvdeux | Vous avez rendez-vous ?
+amis | Il s'assoit à côté du héros. Ils deviennent amis.
+
+touche | La météorite touche presque le sol !
+vitre | La dame tape à la vitre. Vous avez une autorisation d'atterrissage ?
+hesite | La météorite s'arrête. Elle hésite. Elle prend un ticket !
+
+sauve | Le monde est sauvé !
+trois | Trois ans plus tard, c'est enfin son tour.
+fin | Il vous manque une photocopie !

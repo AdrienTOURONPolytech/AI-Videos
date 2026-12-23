@@ -1,0 +1,27 @@
+erreur | Cette année, le Père Noël a fait une erreur. Il a demandé l'autorisation !
+prefecture | Le vingt-quatre décembre, il se pose devant la préfecture.
+ferme | Guichet fermé ! Réouverture le six janvier.
+
+vignette | Une employée veut bien l'aider. Vous avez la vignette Crit'Air des rennes ?
+pet | Rudolph lâche un pet. Crit'Air cinq !
+vtc | Il faut aussi une licence de VTC.
+
+domicile | Et un justificatif de domicile. Pôle Nord, c'est pas un code postal, ça !
+cheminee | Et l'accord de la copropriété, pour chaque cheminée.
+
+lutins | Ensuite, l'inspection du travail. Les lutins font trente-cinq heures. En une nuit !
+rtt | Ils découvrent le mot RTT, et s'assoient tous en même temps.
+
+douane | Un douanier ouvre la hotte. Deux milliards de colis, et vous n'avez rien déclaré ?
+annule | Le Père Noël abandonne. Noël est annulé.
+
+village | Mais dans un petit village de la Sarthe, un maire l'attend dehors !
+arrete | Il a signé un arrêté. Survol autorisé ! Et les rennes ont la priorité absolue.
+vrai | Et ça, c'est vrai !
+
+joie | Le Père Noël pleure de joie.
+cadeaux | Tout le village reçoit ses cadeaux !
+
+avis | Et le reste de la France ? Il a reçu un avis de passage.
+absent | Vous étiez absent. Votre cadeau vous attend au pôle Nord.
+piece | Munissez-vous d'une pièce d'identité !
