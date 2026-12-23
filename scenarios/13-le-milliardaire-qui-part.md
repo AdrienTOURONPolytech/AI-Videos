@@ -16,6 +16,10 @@
 6. Pendant ce temps, Nadia, caissière, ouvre sa feuille d'impôts, soupire et paie. Elle n'a pas de valise dans l'entrée. Elle a juste une entrée.
 7. Il revient par la fenêtre : « Vous m'avez manqué ? » Personne n'avait remarqué qu'il était parti.
 
+## Gags ajoutés pour durer une minute
+
+- Alors il achète une fusée. Direction la Lune : zéro impôt ! Il plante une pancarte : propriété privée. Mais là-haut, pas de route, pas d'hôpital, pas de boulangerie. Et son tuyau d'oxygène fuit. Il appelle un plombier. Trois cent quatre-vingt mille kilomètres de déplacement ! Le devis le fait redescendre tout de suite.
+
 ## La chute
 
 Nadia prend sa valise à lui, la met dehors et tient la porte ouverte, très gentiment : « Allez-y, je vous en prie. » Il recule. « Je partirai demain. »

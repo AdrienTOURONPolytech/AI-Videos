@@ -16,6 +16,10 @@
 6. Le père de Karim, ému : « Moi, à ton âge, je remplissais tout le réservoir. » Personne ne le croit.
 7. Chez le notaire, ils signent. On leur remet les clés… de leur propre voiture.
 
+## Gags ajoutés pour durer une minute
+
+- À la pompe d'à côté, une limousine s'arrête. Le milliardaire regarde le prix, et il repart à vélo ! Un étudiant en demande pour deux euros. On lui sert une goutte, dans un verre à pied. Il la fait tourner. Belle robe, notes de dinosaure, excellente année ! Et le camion-citerne arrive, escorté comme un président !
+
 ## La chute
 
 Ils démarrent, fous de joie. Deux cents mètres. Bouchon. Trois heures à l'arrêt. L'aiguille redescend à zéro. « On a bien profité. »

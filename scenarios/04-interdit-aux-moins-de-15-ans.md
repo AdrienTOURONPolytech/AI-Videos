@@ -16,6 +16,11 @@
 6. Pendant ce temps, Papi a trouvé le compte. Il danse. Mal. 2 millions d'abonnés en trois jours.
 7. Le soir, Léo frappe à sa porte : « Papi, il est 23 heures, pose ce téléphone. » Papi : « Encore cinq minutes ! »
 
+## Gags ajoutés pour durer une minute
+
+- Devant les collèges, il y a maintenant une file de mamies, avec leur tricot. Un grand-père est tellement demandé, qu'il a pris un agent, et un chauffeur ! À la maison de retraite, on n'a jamais reçu autant de visites ! Le mercredi, il faut réserver.
+- Mamie Odette, elle, se fait payer en câlins. Elle a doublé ses tarifs. Et le gouvernement se félicite : enfin, les jeunes parlent à leurs grands-parents !
+
 ## La chute
 
 Léo confisque le téléphone et va se coucher à 20 h 30 avec une verveine. L'interdiction a parfaitement fonctionné.

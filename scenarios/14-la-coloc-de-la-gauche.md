@@ -16,6 +16,11 @@
 6. Drame : fuite d'eau. Tout le monde se tait, attrape un seau. En dix minutes, tout est réparé. Ils sont magnifiques. Ils se regardent, émus : « Quand on veut… »
 7. Musique d'espoir. Ils se prennent dans les bras. Le soleil se lève sur l'union.
 
+## Gags ajoutés pour durer une minute
+
+- Pour faire les courses, c'est compliqué. La liste fait quarante pages, avec un préambule. L'écolo veut des carottes. Le communiste veut des saucisses. Le socialiste propose une synthèse : la saucisse à la carotte ! Tout le monde pleure.
+- L'insoumise dépose neuf cents amendements sur les pâtes. À minuit, ils commandent une pizza. À parts égales, bien sûr ! Mais il y a quatre définitions du mot égal.
+
 ## La chute
 
 Le socialiste ouvre le frigo. « C'est qui, le yaourt ? » Le placard s'ouvre : « Je propose un congrès. »

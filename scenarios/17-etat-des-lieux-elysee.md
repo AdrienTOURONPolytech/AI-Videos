@@ -16,6 +16,11 @@
 6. « Et la dissolution ? » « C'était pour aérer. » On note : A CASSÉ L'ASSEMBLÉE EN VOULANT OUVRIR LA FENÊTRE.
 7. Il réclame sa caution. Éclat de rire général. Même le garde républicain craque.
 
+## Gags ajoutés pour durer une minute
+
+- Dans la salle de bains, un seul objet est usé : le miroir ! Dans le jardin, l'agriculteur creuse sous les rosiers. Il trouve toutes les promesses. Elles n'ont jamais poussé !
+- La dame à la lampe descend à la cave. Des milliers de cahiers de doléances dorment sous la poussière. Qui a écrit tout ça ? Nous ! répondent les propriétaires. Et l'interphone ? Il marche, mais seulement dans un sens. Pour parler. Jamais pour écouter !
+
 ## La chute
 
 Il sort avec un carton. Sur le trottoir, trente-six candidats font déjà la queue avec leur dossier, trois garants et un sourire. La dame soupire : « On devrait peut-être faire des travaux avant de relouer. »
