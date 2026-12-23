@@ -7,7 +7,7 @@ Hors liste : [Dans cette ville, il y a deux types de personnes](tiktok/00-dans-c
 
 ## Scénarios
 
-**48 faites sur 50**. Une case cochée = la vidéo est faite.
+**49 faites sur 50**. Une case cochée = la vidéo est faite.
 
 **Actualité**
 
@@ -40,7 +40,7 @@ Hors liste : [Dans cette ville, il y a deux types de personnes](tiktok/00-dans-c
 21. [x] [La guerre la plus polie du monde](scenarios/21-la-guerre-du-whisky.md) → [vidéo](tiktok/21-la-guerre-du-whisky/)
 22. [x] [La réunion de copropriété mondiale](scenarios/22-onu-la-copropriete.md) → [vidéo](tiktok/22-onu-la-copropriete/)
 23. [x] [Le pire colis de l'Histoire](scenarios/23-cheval-de-troie-colis.md) → [vidéo](tiktok/23-cheval-de-troie-colis/)
-24. [ ] [Le péage le plus cher du monde](scenarios/24-peage-d-ormuz.md)
+24. [x] [Le péage le plus cher du monde](scenarios/24-peage-d-ormuz.md) → [vidéo](tiktok/24-peage-d-ormuz/)
 25. [x] [Le jour où la guerre a perdu 3 à 2](scenarios/25-la-treve-de-1914.md) → [vidéo](tiktok/25-la-treve-de-1914/)
 26. [x] [L'homme qui avait peur de la paix](scenarios/26-le-marchand-d-armes.md) → [vidéo](tiktok/26-le-marchand-d-armes/)
 
