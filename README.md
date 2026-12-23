@@ -7,7 +7,7 @@ Hors liste : [Dans cette ville, il y a deux types de personnes](tiktok/00-dans-c
 
 ## Scénarios
 
-**46 faites sur 50**. Une case cochée = la vidéo est faite.
+**47 faites sur 50**. Une case cochée = la vidéo est faite.
 
 **Actualité**
 
@@ -53,7 +53,7 @@ Hors liste : [Dans cette ville, il y a deux types de personnes](tiktok/00-dans-c
 31. [x] [Expert en curling, 15 jours tous les 4 ans](scenarios/31-expert-en-curling.md) → [vidéo](tiktok/31-expert-en-curling/)
 32. [x] [Ils ont tous disparu au padel](scenarios/32-la-secte-du-padel.md) → [vidéo](tiktok/32-la-secte-du-padel/)
 33. [x] [6 heures d'attente, 12 secondes de vélo](scenarios/33-six-heures-pour-douze-secondes.md) → [vidéo](tiktok/33-six-heures-pour-douze-secondes/)
-34. [ ] [Le vrai ballon d'or](scenarios/34-bernard-le-benevole.md)
+34. [x] [Le vrai ballon d'or](scenarios/34-bernard-le-benevole.md) → [vidéo](tiktok/34-bernard-le-benevole/)
 
 **Trends**
 
