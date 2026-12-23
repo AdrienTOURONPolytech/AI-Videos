@@ -16,6 +16,10 @@
 6. 16 h 12 : l'hélicoptère ! Tout le monde se lève. Papa cherche son téléphone. FFFFFIOUUU. C'est fini.
 7. « T'as vu qui a gagné ? » « J'ai vu un mollet. » La vidéo montre le pouce de Papa, douze secondes.
 
+## Gags ajoutés pour durer une minute
+
+- Pour passer le temps, papi compte les motos de la gendarmerie. Il en est à cent douze. Le petit fait la sieste. Il se réveille avec la glacière imprimée sur la joue. Un monsieur peint sur la route : allez Kévain ! Trop tard, c'est sec. Et la famille d'en face signe la paix : deux merguez, contre un peu d'ombre.
+
 ## La chute
 
 Dans les bouchons du retour, silence. Papi, tout doucement : « C'était quand même mieux que l'an dernier. » L'an dernier, ils s'étaient trompés de route.

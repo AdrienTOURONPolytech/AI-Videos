@@ -16,6 +16,11 @@
 6. À midi, le club est en ruine. Un gamin de 6 ans dirige un gouvernement provisoire.
 7. Bernard arrive en peignoir, 39 de fièvre. Il tape une fois sur la chaudière. Tout se rallume. Les oiseaux chantent.
 
+## Gags ajoutés pour durer une minute
+
+- Quand il pleut, il éponge le terrain. À la main. Il organise la tombola. Il achète tous les tickets, et il gagne son propre jambon ! Sur la photo du club, on ne le voit jamais. C'est lui qui la prend.
+- Pour voir son mari, sa femme a dû s'inscrire en équipe de France des vétérans. Un jour, quelqu'un lui a dit merci. Il a cru que c'était une erreur.
+
 ## La chute
 
 On lui remet enfin un trophée. Il est très ému. Puis il le retourne : « C'est qui qui a rangé ça sans l'essuyer ? »

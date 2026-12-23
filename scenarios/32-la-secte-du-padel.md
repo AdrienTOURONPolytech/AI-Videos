@@ -16,6 +16,11 @@
 6. Encerclée, elle crie : « Mais c'est juste du tennis dans un aquarium ! » Silence. Ils s'avancent. « Une partie. Une seule. »
 7. Elle frappe une balle. La balle rebondit sur la vitre. Elle sourit. Ses yeux changent.
 
+## Gags ajoutés pour durer une minute
+
+- Elle va chez le médecin. Il regarde sa gorge. Dites : smash ! Au commissariat, on prend sa plainte. Nom, prénom, niveau de jeu ? À l'église, le curé ouvre grand les bras. Que la vitre soit avec vous !
+- Même son chat la fixe, avec un petit bandeau. Alors elle prend la route. Dans deux cents mètres, faites un revers ! Sur le panneau de sortie, il y a écrit : complet jusqu'à jeudi.
+
 ## La chute
 
 Un nouvel employé arrive lundi. Clara l'attend avec un drôle de sac. « Tu devrais essayer. » Au fond, tout seul, le dernier joueur de squash pleure.

@@ -16,6 +16,11 @@
 6. Cérémonie de clôture. La flamme s'éteint. Dans les yeux de Didier aussi.
 7. Lundi : son collègue lui parle de curling. « De quoi ? »
 
+## Gags ajoutés pour durer une minute
+
+- Au saut à ski, il se penche en avant, avec le sauteur. Adieu, la lampe ! En luge, il est furieux. Trop large, le virage ! Lui, il rate tous ses créneaux. Il met son réveil à quatre heures du matin, pour encourager un Norvégien. Il est norvégien, maintenant. Du côté de son pull.
+- À la boulangerie, il conteste. La dame est partie avant le signal ! Samedi, il essaie enfin la patinoire. Trois secondes debout. Record personnel ! Il accuse la glace. Il accuse le public. Il accuse ses chaussettes. Une petite fille de quatre ans le double, en marche arrière.
+
 ## La chute
 
 Quatre ans plus tard, la télé s'allume toute seule. Didier ouvre un œil. D'une voix d'outre-tombe : « … Elle a mal farté. »

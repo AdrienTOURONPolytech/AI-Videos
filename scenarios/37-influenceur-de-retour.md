@@ -16,6 +16,11 @@
 6. À l'arrivée, il embrasse le sol. Puis il voit une feuille d'impôts qui l'attend avec une pancarte à son nom, comme un chauffeur.
 7. Il pâlit. Il court. La feuille court aussi. Elle est plus rapide.
 
+## Gags ajoutés pour durer une minute
+
+- Il fait ses bagages. Sept valises de lunettes de soleil, et un seul slip. Il doit rendre la voiture de sport. Elle était louée à l'heure. La montre aussi. Et le chien ! Il filme quand même sa fuite. Moins vingt pour cent, avec le code panique !
+- À l'aéroport, il exige la file des stars. On lui montre la file. La grande. J'ai deux millions d'abonnés ! Un abonné le prend en photo, et passe devant.
+
 ## La chute
 
 Trois semaines plus tard, tout est calme là-bas. Story numéro 3, valise à la main : « Bon, la France, c'est plus possible. »

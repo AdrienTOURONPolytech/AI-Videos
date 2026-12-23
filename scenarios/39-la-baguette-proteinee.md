@@ -16,6 +16,10 @@
 6. Mamie Jeanne demande une baguette normale. La boutique se fige. « Une… avec du GLUTEN ? » Quelqu'un s'évanouit, mais bien gainé.
 7. Marcel craque et avoue tout : « C'est du pain ! Ça a toujours été du pain ! » Silence. Un colosse goûte, larme à l'œil : « C'est… bon. » Il avait oublié que la nourriture avait un goût.
 
+## Gags ajoutés pour durer une minute
+
+- Le nouveau maire est élu avec un programme simple : trente grammes par habitant. Dans la rue, un chien promène sa maîtresse. À bout de bras ! À la cantine, les enfants soulèvent la dame de service. Elle est ravie ! Même les pigeons ont des abdos. Ils ne volent plus, ils font des pompes. Et la mouche du début ? Elle porte le client ! D'une seule patte.
+
 ## La chute
 
 La mode passe. Marcel efface l'ardoise, soulagé. Le lendemain, il écrit, pour voir : BAGUETTE QUI FAIT DORMIR. On entend des pas au loin. Beaucoup de pas.
