@@ -7,7 +7,7 @@ Hors liste : [Dans cette ville, il y a deux types de personnes](tiktok/00-dans-c
 
 ## Scénarios
 
-**51 faites sur 51**. Une case cochée = la vidéo est faite.
+**51 faites sur 75**. Une case cochée = la vidéo est faite.
 
 **Actualité**
 
@@ -82,3 +82,33 @@ Hors liste : [Dans cette ville, il y a deux types de personnes](tiktok/00-dans-c
 **Actualité**
 
 51. [x] [Il est interdit de mourir le samedi](scenarios/51-interdit-de-mourir-le-samedi.md) → [vidéo](tiktok/51-interdit-de-mourir-le-samedi/)
+52. [ ] [Le renard qui volait des boules de pétanque](scenarios/52-renard-voleur-de-petanque.md)
+53. [ ] [Plus personne n'appelle Mamie](scenarios/53-plus-personne-n-appelle-mamie.md)
+54. [ ] [Il a raté le test du robot](scenarios/54-il-a-rate-le-test-du-robot.md)
+55. [ ] [Remplacée par une IA, suppliée de revenir](scenarios/55-remplacee-par-une-ia.md)
+56. [ ] [Douze ans de papier toilette](scenarios/56-douze-ans-de-papier-toilette.md)
+57. [ ] [L'école qui a inscrit quinze moutons](scenarios/57-l-ecole-des-moutons.md)
+58. [ ] [SOS plombier, direction la Lune](scenarios/58-un-plombier-pour-la-lune.md)
+59. [ ] [Une de ces peluches respire](scenarios/59-une-peluche-respire.md)
+60. [ ] [Son frigo lui passe des pubs](scenarios/60-le-frigo-et-ses-pubs.md)
+61. [ ] [Le stagiaire est devenu roi de France](scenarios/61-le-stagiaire-roi-de-france.md)
+
+**Politique**
+
+62. [ ] [Le président tombé du train](scenarios/62-le-president-tombe-du-train.md)
+63. [ ] [Le rhinocéros a gagné l'élection](scenarios/63-le-rhinoceros-elu.md)
+64. [ ] [L'homme qui a agrandi la Belgique](scenarios/64-il-a-agrandi-la-belgique.md)
+65. [ ] [Le maire était un chat](scenarios/65-le-maire-est-un-chat.md)
+66. [ ] [Le Français qui répond à tous les sondages](scenarios/66-le-francais-toujours-sonde.md)
+67. [ ] [Le service après-vente des promesses](scenarios/67-retour-des-promesses.md)
+68. [ ] [Trois heures pour un banc](scenarios/68-trois-heures-pour-un-banc.md)
+
+**Guerre**
+
+69. [ ] [La guerre de 38 minutes](scenarios/69-la-guerre-de-38-minutes.md)
+70. [ ] [Partis à 80, revenus à 81](scenarios/70-partis-a-80-revenus-a-81.md)
+71. [ ] [Le caporal était un ours](scenarios/71-le-caporal-etait-un-ours.md)
+72. [ ] [La France a construit un faux Paris](scenarios/72-le-faux-paris.md)
+73. [ ] [La guerre du cochon](scenarios/73-la-guerre-du-cochon.md)
+74. [ ] [Napoléon contre les lapins](scenarios/74-napoleon-contre-les-lapins.md)
+75. [ ] [L'armée gonflable](scenarios/75-l-armee-gonflable.md)
