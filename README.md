@@ -7,7 +7,7 @@ Hors liste : [Dans cette ville, il y a deux types de personnes](tiktok/00-dans-c
 
 ## Scénarios
 
-**54 faites sur 75**. Une case cochée = la vidéo est faite.
+**55 faites sur 75**. Une case cochée = la vidéo est faite.
 
 **Actualité**
 
@@ -85,7 +85,7 @@ Hors liste : [Dans cette ville, il y a deux types de personnes](tiktok/00-dans-c
 52. [x] [Le renard qui volait des boules de pétanque](scenarios/52-renard-voleur-de-petanque.md) → [vidéo](tiktok/52-renard-voleur-de-petanque/)
 53. [x] [Plus personne n'appelle Mamie](scenarios/53-plus-personne-n-appelle-mamie.md) → [vidéo](tiktok/53-plus-personne-n-appelle-mamie/)
 54. [x] [Il a raté le test du robot](scenarios/54-il-a-rate-le-test-du-robot.md) → [vidéo](tiktok/54-il-a-rate-le-test-du-robot/)
-55. [ ] [Remplacée par une IA, suppliée de revenir](scenarios/55-remplacee-par-une-ia.md)
+55. [x] [Remplacée par une IA, suppliée de revenir](scenarios/55-remplacee-par-une-ia.md) → [vidéo](tiktok/55-remplacee-par-une-ia/)
 56. [ ] [Douze ans de papier toilette](scenarios/56-douze-ans-de-papier-toilette.md)
 57. [ ] [L'école qui a inscrit quinze moutons](scenarios/57-l-ecole-des-moutons.md)
 58. [ ] [SOS plombier, direction la Lune](scenarios/58-un-plombier-pour-la-lune.md)

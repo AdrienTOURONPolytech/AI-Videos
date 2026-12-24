@@ -8,13 +8,13 @@
 
 ## Le scénario
 
-1. En janvier, Martine a été remplacée par une intelligence artificielle. En juin, toute la direction a sonné chez Martine. Reprenons. À sa place, on installe un grand cube lumineux. Quatre mille mails en une seconde ! Le patron danse sur son bureau.
-2. Petit défaut : le cube dit oui à tout. Quatre-vingt-dix pour cent de remise ? Oui ! Le camion gratuit ? Oui ! Une dame est repartie avec le bâtiment B. Il organise une réunion, le trente et un février, à trois heures du matin, salle douze. Tout le monde la cherche, avec des lampes. Il n'y a pas de salle douze !
-3. Puis l'imprimante s'arrête. On appelle un ingénieur, un consultant, un magicien. On demande au cube : qui peut nous sauver ? Il réfléchit. Et il affiche : Martine !
+1. En janvier, Martine a été remplacée par une intelligence artificielle. En juin, toute la direction était à genoux devant chez elle ! Reprenons. À sa place, on installe un grand cube lumineux. Quatre mille mails en une seconde ! Le patron danse sur son bureau. Il ne mange pas, il ne dort pas, il ne dit jamais bonjour.
+2. Petit défaut : le cube dit oui à tout. Quatre-vingt-dix pour cent de remise ? Oui ! Le camion gratuit ? Oui ! Une dame est repartie avec le bâtiment B. Des vacances en juillet ? Oui ! En août aussi ? Oui ! Toute l'année ? Oui ! Il organise une réunion, le trente et un février, à trois heures du matin, salle douze. Tout le monde la cherche, avec des lampes. Il n'y a pas de salle douze !
+3. Puis l'imprimante s'arrête. On appelle un ingénieur, un consultant, un magicien. Le patron lui parle doucement. Puis il lui parle beaucoup moins doucement. On demande au cube : qui peut nous sauver ? Il réfléchit. Et il affiche : Martine !
 
 ## La chute
 
-Voilà la direction, à genoux dans les tomates. Martine revient, sur un tapis rouge. Elle éteint l'imprimante. Elle la rallume. Ça marche ! Le patron pleure. Et le cube ? Il est stagiaire. Il fait les cafés. Martine ? C'est normal, la fumée ?
+Voilà la direction, à genoux dans les tomates. Martine finit d'arroser. Puis elle donne son prix. Le patron s'évanouit. Elle revient, sur un tapis rouge. Elle éteint l'imprimante. Elle la rallume. Ça marche ! Le patron pleure. Et le cube ? Il est stagiaire. Il fait les cafés. Martine ? C'est normal, la fumée ? Abonne-toi, et envoie cette vidéo à ta Martine !
 
 ## Légende
 
