@@ -7,7 +7,7 @@ Hors liste : [Dans cette ville, il y a deux types de personnes](tiktok/00-dans-c
 
 ## Scénarios
 
-**66 faites sur 75**. Une case cochée = la vidéo est faite.
+**67 faites sur 75**. Une case cochée = la vidéo est faite.
 
 **Actualité**
 
@@ -101,7 +101,7 @@ Hors liste : [Dans cette ville, il y a deux types de personnes](tiktok/00-dans-c
 65. [x] [Le maire était un chat](scenarios/65-le-maire-est-un-chat.md) → [vidéo](tiktok/65-le-maire-est-un-chat/)
 66. [x] [Le Français qui répond à tous les sondages](scenarios/66-le-francais-toujours-sonde.md) → [vidéo](tiktok/66-le-francais-toujours-sonde/)
 67. [ ] [Le service après-vente des promesses](scenarios/67-retour-des-promesses.md)
-68. [ ] [Trois heures pour un banc](scenarios/68-trois-heures-pour-un-banc.md)
+68. [x] [Trois heures pour un banc](scenarios/68-trois-heures-pour-un-banc.md) → [vidéo](tiktok/68-trois-heures-pour-un-banc/)
 
 **Guerre**
 
