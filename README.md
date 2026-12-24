@@ -7,7 +7,7 @@ Hors liste : [Dans cette ville, il y a deux types de personnes](tiktok/00-dans-c
 
 ## Scénarios
 
-**62 faites sur 75**. Une case cochée = la vidéo est faite.
+**63 faites sur 75**. Une case cochée = la vidéo est faite.
 
 **Actualité**
 
@@ -97,7 +97,7 @@ Hors liste : [Dans cette ville, il y a deux types de personnes](tiktok/00-dans-c
 
 62. [x] [Le président tombé du train](scenarios/62-le-president-tombe-du-train.md) → [vidéo](tiktok/62-le-president-tombe-du-train/)
 63. [x] [Le rhinocéros a gagné l'élection](scenarios/63-le-rhinoceros-elu.md) → [vidéo](tiktok/63-le-rhinoceros-elu/)
-64. [ ] [L'homme qui a agrandi la Belgique](scenarios/64-il-a-agrandi-la-belgique.md)
+64. [x] [L'homme qui a agrandi la Belgique](scenarios/64-il-a-agrandi-la-belgique.md) → [vidéo](tiktok/64-il-a-agrandi-la-belgique/)
 65. [ ] [Le maire était un chat](scenarios/65-le-maire-est-un-chat.md)
 66. [ ] [Le Français qui répond à tous les sondages](scenarios/66-le-francais-toujours-sonde.md)
 67. [ ] [Le service après-vente des promesses](scenarios/67-retour-des-promesses.md)
