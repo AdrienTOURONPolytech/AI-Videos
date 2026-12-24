@@ -7,7 +7,7 @@ Hors liste : [Dans cette ville, il y a deux types de personnes](tiktok/00-dans-c
 
 ## Scénarios
 
-**74 faites sur 75**. Une case cochée = la vidéo est faite.
+**75 faites sur 75**. Une case cochée = la vidéo est faite.
 
 **Actualité**
 
@@ -111,4 +111,4 @@ Hors liste : [Dans cette ville, il y a deux types de personnes](tiktok/00-dans-c
 72. [x] [La France a construit un faux Paris](scenarios/72-le-faux-paris.md) → [vidéo](tiktok/72-le-faux-paris/)
 73. [x] [La guerre du cochon](scenarios/73-la-guerre-du-cochon.md) → [vidéo](tiktok/73-la-guerre-du-cochon/)
 74. [x] [Napoléon contre les lapins](scenarios/74-napoleon-contre-les-lapins.md) → [vidéo](tiktok/74-napoleon-contre-les-lapins/)
-75. [ ] [L'armée gonflable](scenarios/75-l-armee-gonflable.md)
+75. [x] [L'armée gonflable](scenarios/75-l-armee-gonflable.md) → [vidéo](tiktok/75-l-armee-gonflable/)
