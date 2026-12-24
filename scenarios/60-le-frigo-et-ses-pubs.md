@@ -8,13 +8,13 @@
 
 ## Le scénario
 
-1. Thomas a payé son frigo deux mille euros. Pour l'ouvrir, il doit regarder une pub ! Il tend la main. Ouverture dans cinq, quatre, trois. Au petit déjeuner : une pub pour le lait, deux pour le beurre ! Les œufs ne sont pas disponibles dans votre région.
-2. Du fromage, à vingt-trois heures ? Regardez plutôt cette salade ! Thomas craque. Il prend l'abonnement sans pub. Sauf le congélateur. Ça, c'est l'abonnement plus plus ! Seul le bac à légumes est gratuit. Personne ne l'avait remarqué. Et ça se propage. Avant de tirer la chasse, une courte page de publicité !
+1. Thomas a payé son frigo deux mille euros. Pour l'ouvrir, il doit regarder une pub ! Il tend la main. Ouverture dans cinq, quatre, trois. Au petit déjeuner : une pub pour le lait, deux pour le beurre ! Les œufs ne sont pas disponibles dans votre région. Et le yaourt ? Veuillez d'abord accepter les cookies. Et pour refermer la porte, il faut mettre cinq étoiles.
+2. Du fromage, à vingt-trois heures ? Regardez plutôt cette salade ! Thomas craque. Il prend l'abonnement sans pub. Sauf le congélateur. Ça, c'est l'abonnement plus plus ! Seul le bac à légumes est gratuit. Personne ne l'avait remarqué. Le grille-pain s'y met aussi. Il rend la tartine après le générique. Et ça se propage. Avant de tirer la chasse, une courte page de publicité ! Le four, lui, demande un mot de passe. La tarte est déjà brûlée.
 3. À la cave, on retrouve le frigo de mamie. Orange. Il ronfle. Il s'ouvre du premier coup ! Les voisins font la queue, les larmes aux yeux. Mais le gâteau d'anniversaire est dans l'autre.
 
 ## La chute
 
-Vexé, le frigo se verrouille. Compte à rebours. Trois. Deux. Un. La porte s'ouvre. Une lumière dorée. Le gâteau est là ! Et le gâteau s'allume. Avant de souffler, une courte page de publicité !
+Vexé, le frigo se verrouille. Compte à rebours. Trois. Deux. Un. La porte s'ouvre. Une lumière dorée. Le gâteau est là ! Et le gâteau s'allume. Avant de souffler, une courte page de publicité ! Abonne-toi. C'est gratuit, et ça n'ouvre même pas le frigo !
 
 ## Légende
 
